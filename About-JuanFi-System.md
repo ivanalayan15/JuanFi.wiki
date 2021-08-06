@@ -1,0 +1,14 @@
+JuanFi is an opensource pisowifi software for mikrotik hotspot
+
+## Features
+
+### Coinslot System
+* Mikrotik integration
+* Pause expiration
+* Codeless generation
+
+### Admin System
+* Initial setup of the system
+* Mikrotik connection setup, SSID setup, coinslot settings
+* Promo Rates configuration ( Rates, expiration)
+* Dashboard, Sales report
