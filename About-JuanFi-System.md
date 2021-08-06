@@ -6,6 +6,7 @@ JuanFi is an opensource pisowifi software for mikrotik hotspot using NodeMcuV3
 * Mikrotik integration
 * Pause expiration
 * Codeless generation
+* Cool HTML template
 
 ### Admin System
 * Initial setup of the system
