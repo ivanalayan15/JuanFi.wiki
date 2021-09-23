@@ -18,7 +18,7 @@ To fix the issue, we need to have assumptions
 
 ## Implementation
 
-Base on the script above we have the idea how to solve the current issue doing it manually actually is easy but we want it to be automated whenever the user do a login.
+Base on the script above we have the idea how to solve the current issue doing it manually actually is easy but we want it to be automated whenever the user do a login. I created a script below and to implement the idea
 
 This solution does not need any integration with the nodemcu / esp its a direct solution in Mikrotik
 
