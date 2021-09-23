@@ -28,7 +28,7 @@ This solution does not need any integration with the nodemcu / esp its a direct 
 2.) Add this script in the hotspot user profile on the on login event script, this script is the one do the kicking of previous session when its not equal to the current login mac address.
 ```bash
 :local cmac $"mac-address"
-:foreach AU in=[/ip hotspot active find user="$user"] do={	
+:foreach AU in=[/ip hotspot active find user="$username"] do={
   :local amac [/ip hotspot active get $AU mac-address];
   :if ($cmac!=$amac) do={  /ip hotspot active remove [/ip hotspot active find mac-address="$amac"]; }
 }
