@@ -1,4 +1,4 @@
-# Random Mac Synchronization
+## Introduction
 
 There's no really a fix for random mac address currently available for Mikrotik, and its more on mikrotik side to develop a way how to do the synchronization. But there are many ways how to solve the issue currently our system.
 
