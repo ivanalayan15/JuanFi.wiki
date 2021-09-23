@@ -14,6 +14,7 @@ To fix the issue, we need to have assumptions
 
 1. A voucher can be use by 1 device at a time
 2. When the voucher is use by a new device(new address) we will kick out the previous session
+3. No mac fix address in your voucher
 
 ## Implementation
 
