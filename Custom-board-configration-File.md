@@ -1,3 +1,6 @@
+Sample Custom board configuration file:
+
+```bash
 {
 	"maker": "Juanfi CB maker",
 	"hardwareType": "ESP32",
@@ -11,3 +14,4 @@
 	"lcdSDAPin": "21",
 	"lcdSCLPin": "22"
 }
+```
